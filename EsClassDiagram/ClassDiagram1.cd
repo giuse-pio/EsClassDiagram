@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="EsClassDiagram.DonateFor">
+    <Position X="0.75" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAACAAAAAiAAAAAKAAgAAAAgAAAAAAAAAAAIAAAAAA=</HashCode>
+      <FileName>DonateFor.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsCollectionAssociation>
+      <Property Name="Aziende" />
+      <Property Name="Donatori" />
+      <Property Name="Donazioni" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="EsClassDiagram.Azienda">
+    <Position X="4.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Azienda.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsCollectionAssociation>
+      <Property Name="Progetti" />
+    </ShowAsCollectionAssociation>
+  </Class>
+  <Class Name="EsClassDiagram.Progetto">
+    <Position X="8.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAgAAAAAAAEAAAAACAAAAIAAAAAAAAABA=</HashCode>
+      <FileName>Progetto.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="EsClassDiagram.Donatore">
+    <Position X="4.25" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAA=</HashCode>
+      <FileName>Donatore.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="EsClassDiagram.Donazione">
+    <Position X="4.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>gAAAAAAAAAAAAAAAAEIAAAAAAAAAABAAAAAAAAAAAAA=</HashCode>
+      <FileName>Donazione.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Property Name="Donatore" />
+      <Property Name="Progetto" />
+    </ShowAsAssociation>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
